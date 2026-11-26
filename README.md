@@ -22,12 +22,13 @@
 
 Vercel
 
-1. Upload all project files to a GitHub repository.
-2. Keep the repository private if preferred.
-3. Visit "Vercel" (https://vercel.com/).
-4. Import your GitHub repository.
-5. Configure deployment settings if required.
-6. Click Deploy.
+1. unzip first
+2. Upload all project files to a GitHub repository.
+3. Keep the repository private if preferred.
+4. Visit "Vercel" (https://vercel.com/).
+5. Import your GitHub repository.
+6. Configure deployment settings if required.
+7. Click Deploy.
 
 <p align="center">
   <i>Your deployment will be accessible through your Vercel URL once successfully deployed.</i>
