@@ -47,11 +47,13 @@ Technology| Purpose
 
 📂 Project Structure
 
-📦 TempMail
- ┣ 📂 templates
- ┃ ┗ 📜 index.html
- ┣ 📜 app.py
- ┗ 📜 requirements.txt
+tempmail/
+├── app.py
+├── requirements.txt
+├── README.md
+└── templates/
+    └── index.html
+
 
 ---
 
