@@ -48,10 +48,10 @@ Technology| Purpose
 📂 Project Structure
 
 tempmail/
-├── app.py
-├── requirements.txt
-├── README.md
-└── templates/
+ ├── app.py
+ ├── requirements.txt
+ ├── README.md
+ └── templates/
     └── index.html
 
 
